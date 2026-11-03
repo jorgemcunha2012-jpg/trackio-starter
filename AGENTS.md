@@ -1,6 +1,6 @@
 # Orientação para trabalhar neste repositório
 
-Este é um Trackio independente para uma nova operação. Não use o banco, o domínio, as chaves nem os dados de compradores de outra instalação.
+Este é um Trackio independente para uma nova operação. Não use o banco, o domínio, as chaves nem os dados de compradores de outra instalação. Para configurar um novo operador, siga `ONBOARDING.md` e o roteiro inicial de `PROMPT-CODEX.md`.
 
 Para começar, leia `README.md`, rode `npm ci`, `npm run setup:local` e as migrações locais. Depois execute `npm test`, `npm run lint` e `npm run build` antes de publicar alterações.
 

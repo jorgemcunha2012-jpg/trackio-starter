@@ -2,6 +2,8 @@
 
 Este repositório contém uma cópia do aplicativo Trackio para uma **nova operação**. O código é React/Vite no navegador, Cloudflare Worker na API, D1 para dados e Resend para e-mails. O banco começa sem compradores, pedidos, mensagens ou produtos da operação original. Nenhuma chave de produção acompanha o código.
 
+Para configurar a operação com o Codex, siga o [guia de onboarding](ONBOARDING.md) e cole o [prompt inicial](PROMPT-CODEX.md) em uma conversa aberta na pasta do repositório.
+
 ## Rodar no Codex/localmente
 
 Requisitos: Node.js 22.13+ e uma conta Cloudflare para publicar. No terminal do Codex:
