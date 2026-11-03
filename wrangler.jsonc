@@ -1,0 +1,6 @@
+{
+ "name":"trackio", "main":"server/worker.ts", "compatibility_date":"2026-03-17",
+ "assets":{"directory":"./dist/client","binding":"ASSETS","not_found_handling":"single-page-application"},
+ "d1_databases":[{"binding":"DB","database_name":"trackio-local","database_id":"local-trackio","migrations_dir":"drizzle"}],
+ "triggers":{"crons":["*/5 * * * *"]}
+}

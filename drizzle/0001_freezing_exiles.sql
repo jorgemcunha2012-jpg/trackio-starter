@@ -1,0 +1,1 @@
+ALTER TABLE `messages` ADD `first_attempt_at` integer;
