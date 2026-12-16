@@ -2,6 +2,8 @@
 
 Este repositório contém uma cópia do aplicativo Trackio para uma **nova operação**. O código é React/Vite no navegador, Cloudflare Worker na API, D1 para dados e Resend para e-mails. O banco começa sem compradores, pedidos, mensagens ou produtos da operação original. Nenhuma chave de produção acompanha o código.
 
+O modelo de checkout da loja `monaco-premium` inclui o visual e o assunto usados na versão publicada em 12/12/2026. Ele é um exemplo específico: altere ou remova esse modelo e seu remetente antes de usar esse slug para outra loja. Os demais cadastros, identidade visual, domínio e migrações de catálogo são independentes; esta cópia não é um espelho exato da operação original.
+
 Para configurar a operação com o Codex, siga o [guia de onboarding](ONBOARDING.md) e cole o [prompt inicial](PROMPT-CODEX.md) em uma conversa aberta na pasta do repositório.
 
 ## Rodar no Codex/localmente
